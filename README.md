@@ -1,2 +1,2 @@
-# staplesmp.github.io
-StapleSMP ip
+welcome to the offical StapleSMP website!
+minecraft ip: staplesmp.github.io
